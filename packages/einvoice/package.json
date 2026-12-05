@@ -74,11 +74,11 @@
   },
   "devDependencies": {
     "@types/big.js": "^7.0.0",
-    "@types/node": "^24.0.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^24.19.4",
+    "@vitest/coverage-v8": "^5.1.2",
     "saxon-js": "2.7.0",
     "tsup": "^9.0.0",
     "typescript": "~6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
